@@ -5,7 +5,7 @@ An intelligent web application that analyzes customer reviews, survey responses,
 ---
 
 ## 🌐 Live Demo
-👉 [Open Live App](https://bharathgaju-ai-sentiment-analyzer.streamlit.app)
+👉 [[Open Live App](https://bharathgaju-ai-sentiment-analyzer.streamlit.app)](https://ai-sentiment-analyzer-yvdznycxb7ckzr5h5sppyf.streamlit.app/)
 
 ---
 
